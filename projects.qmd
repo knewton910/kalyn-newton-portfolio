@@ -129,39 +129,6 @@ page-layout: full
           </div>
         </article>
 
-
-        <!-- LINKEDIN ANALYTICS -->
-        <article class="project-card">
-
-          <div class="project-card-image">
-  <img
-    src="images/LinkedIn-screenshot.png"
-    alt="LinkedIn communications analytics showing average likes and reposts by organic post category"
-    class="project-preview-image"
-  >
-</div>
-
-          <div class="project-card-body">
-
-            <h3>LinkedIn Communications Analytics</h3>
-
-            <div class="project-tags">
-              <span>Social Media Analytics</span>
-              <span>Health Communication</span>
-              <span>Strategy</span>
-            </div>
-
-            <button
-  class="project-view-button"
-  type="button"
-  data-project-modal="linkedin-analytics-modal"
->
-  VIEW PROJECT <span aria-hidden="true">→</span>
-</button>
-
-          </div>
-        </article>
-
       </div>
 
 
@@ -208,6 +175,50 @@ page-layout: full
       </button>
 
       <div class="projects-carousel" id="academic-projects">
+
+
+
+<!-- HEALTH IN CONTEXT -->
+<article class="project-card">
+
+  <div class="project-card-image">
+    <img
+      src="images/health-in-context.png"
+      alt="Health in Context website exploring hypertension, community health disparities, and healthcare accessibility through interactive data visualizations"
+      class="project-preview-image"
+    >
+  </div>
+
+  <div class="project-card-body">
+
+    <h3>Health in Context</h3>
+
+    <p class="project-card-subtitle">
+      An Interactive Public Health Data Story
+    </p>
+
+    <div class="project-tags">
+      <span>R Programming</span>
+      <span>Spatial Epidemiology</span>
+      <span>Health Informatics</span>
+    </div>
+
+    <p class="project-card-subtitle">
+      Explore hypertension prevalence, social vulnerability,
+      and healthcare accessibility through interactive
+      maps and public health data visualizations.
+    </p>
+
+    <a
+      href="https://knewton910.github.io/health-in-context/"
+      class="project-view-button"
+      target="_blank"
+      rel="noopener noreferrer">
+      VIEW PROJECT <span aria-hidden="true">→</span>
+    </a>
+
+  </div>
+</article>
 
 
         <!-- AGE AT FIRST LIVE BIRTH -->
@@ -624,48 +635,6 @@ page-layout: full
 
 </dialog>
 
-<!-- =========================================================
-     LINKEDIN ANALYTICS MODAL
-     ========================================================= -->
-
-<dialog class="project-modal linkedin-project-modal" id="linkedin-analytics-modal">
-
-  <div class="project-modal-inner linkedin-modal-inner">
-
-    <button
-      type="button"
-      class="project-modal-close"
-      aria-label="Close LinkedIn Analytics project viewer">
-      ×
-    </button>
-
-    <div class="project-modal-header">
-
-      <p class="project-modal-kicker">
-        WELLNESS EQUITY ALLIANCE • 2025–2026
-      </p>
-
-      <h2>LinkedIn Communications Analytics</h2>
-
-      <p class="linkedin-modal-label">
-        SELECTED PRESENTATION HIGHLIGHTS
-      </p>
-
-    </div>
-
-
-    <div class="linkedin-pdf-viewer">
-
-      <iframe
-        src="files/LinkedIn-Analytics-Revised.pdf#toolbar=0&navpanes=0&scrollbar=1"
-        title="Selected presentation highlights from the LinkedIn Communications Analytics project">
-      </iframe>
-
-    </div>
-
-  </div>
-
-</dialog>
 
 <!-- =========================================================
      AGE AT FIRST LIVE BIRTH R PROJECT MODAL
@@ -822,8 +791,7 @@ page-layout: full
 <div id="projects-bottom"></div>
 ```
 
-
-
+\`\`\`{=html}
 
 ```{=html}
 <script>
@@ -1060,3 +1028,4 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+```
